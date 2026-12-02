@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Kentucky
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Kentucky, United States, which global-law reads at `united-states/kentucky-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Kentucky, United States, which global-law reads at `united-states/kentucky/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Kentucky in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 5,723 decisions from 1961-10-17 to the end of the source (S.W.2d, S.W.3d).
